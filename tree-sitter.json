@@ -1,0 +1,29 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "gowork",
+      "camelcase": "Gowork",
+      "title": "go.work",
+      "scope": "source.gowork",
+      "path": ".",
+      "file-types": ["go.work"],
+      "highlights": "queries/highlights.scm",
+      "injection-regex": "^gowork$"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "go.work grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Omer Tuchfeld",
+        "email": "omer@tuchfeld.dev"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/grammar-grove/tree-sitter-gowork"
+    }
+  }
+}
